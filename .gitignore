@@ -1,0 +1,17 @@
+# Variables de entorno y claves privadas
+.env
+.env.*
+!.env.example
+
+# Caché y archivos temporales de Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
